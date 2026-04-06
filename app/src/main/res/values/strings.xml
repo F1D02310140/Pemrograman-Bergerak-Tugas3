@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">StudentFormApp</string>
+    <string name="title">Form Mahasiswa</string>
+    <string name="btn">Tampilkan Profil</string>
+</resources>
